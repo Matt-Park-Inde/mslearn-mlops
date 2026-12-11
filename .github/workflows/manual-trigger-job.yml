@@ -16,5 +16,5 @@ jobs:
       with:
         creds: ${{secrets.AZURE_CREDENTIALS}}
     - name: Run Azure Machine Learning training job
-      run: az ml job create -f src/job.yml --stream --resource-group rg-ai300-l5e5344208ba54dd7b7 --workspace-name mlw-ai300-l5e5344208ba54dd7b7
+      run: az ml job create -f src/job.yml --debug --resource-group rg-ai300-l5e5344208ba54dd7b7 --workspace-name mlw-ai300-l5e5344208ba54dd7b7
 
